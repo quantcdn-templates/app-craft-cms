@@ -1,4 +1,5 @@
-FROM ghcr.io/quantcdn-templates/app-apache-php:8.4
+ARG PHP_VERSION=8.4
+FROM ghcr.io/quantcdn-templates/app-apache-php:${PHP_VERSION}
 
 # Set working directory
 WORKDIR /var/www/html

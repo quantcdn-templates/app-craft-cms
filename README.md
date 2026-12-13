@@ -8,6 +8,7 @@ A production-ready Craft CMS template for deploying to Quant Cloud.
 
 - **Craft CMS 5.x** - The latest version of Craft CMS
 - **PHP 8.4** - Modern PHP with Apache
+- **PHP 8.5** images are also published: each tag has a `-php8.5` variant (for example `:latest-php8.5`). The tags without a suffix stay on PHP 8.4.
 - **MySQL 8.4** - Production-ready database
 - **Docker-based** - Consistent development and production environments
 - **Quant Cloud optimized** - Pre-configured for Quant Cloud deployment
